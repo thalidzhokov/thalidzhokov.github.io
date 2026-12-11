@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albert Thalidzhokov</title>
+<meta name="description" content="Albert Thalidzhokov — Python, JavaScript, PHP, Docker, Ansible, Terraform.">
+<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f3f0e8;
+  --ink: #1c1915;
+  --muted: #5e584f;
+  --line: #ddd6c8;
+  --star: #8a5e14;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141311;
+    --ink: #ece7df;
+    --muted: #b3ab9f;
+    --line: #2c2924;
+    --star: #e0c48a;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.5 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+}
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+h1, h2, p { margin: 0; }
+h1 {
+  font-size: 1.85rem;
+  line-height: 1.15;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 0 0 0.75rem;
+}
+.who {
+  display: flex;
+  gap: 1.15rem;
+  align-items: flex-start;
+}
+.who img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--line);
+  flex: none;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.85rem 0 0;
+}
+.links + .links { margin-top: 0.35rem; }
+section + section { margin-top: 2.4rem; }
+.line { margin: 0 0 0.4rem; }
+.line:last-child { margin-bottom: 0; }
+.repos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.repos li {
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+}
+.repos li:last-child { border-bottom: 1px solid var(--line); }
+.head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+}
+.repo {
+  font-family: ui-monospace, "Cascadia Code", "Segoe UI Mono", Consolas, monospace;
+  font-size: 0.95rem;
+}
+.repos p {
+  margin-top: 0.25rem;
+  color: var(--muted);
+}
+.stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  color: var(--star);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 520px) {
+  main { padding-top: 2rem; }
+  h1 { font-size: 1.5rem; }
+  .who img { width: 72px; height: 72px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="who" aria-label="Контакты">
+    <img src="https://avatars.githubusercontent.com/u/5680364?s=192&v=4" width="96" height="96" alt="Albert Thalidzhokov">
+    <div>
+      <h1>Albert Thalidzhokov</h1>
+      <ul class="links">
+        <li><a href="https://github.com/thalidzhokov">GitHub</a></li>
+        <li><a href="https://packagist.org/users/thalidzhokov/">Packagist</a></li>
+        <li><a href="https://codepen.io/thalidzhokov">CodePen</a></li>
+      </ul>
+      <ul class="links">
+        <li><a href="mailto:thalidzhokov@gmail.com">thalidzhokov@gmail.com</a></li>
+        <li><a href="https://t.me/tkhalidzhokov">Telegram @tkhalidzhokov</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="stack-title">
+    <h2 id="stack-title">Стек</h2>
+    <p class="line">Python · JavaScript · PHP</p>
+    <p class="line">Docker · Ansible · Terraform</p>
+    <p class="line"><a href="https://hub.docker.com/r/thalidzhokov/mariadb">MariaDB</a> · PostgreSQL · Redis · Kafka · Debezium</p>
+  </section>
+
+  <section aria-labelledby="projects-title">
+    <h2 id="projects-title">Проекты</h2>
+    <ul class="repos">
+      <li>
+        <div class="head">
+          <a class="repo" href="https://github.com/thalidzhokov/whmcs-blockchain">whmcs-blockchain</a>
+          <span class="stars" aria-label="24 на GitHub"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 1.15l1.76 3.82 4.18.52-3.08 2.88.8 4.15L8 10.48l-3.66 2.04.8-4.15L2.06 5.49l4.18-.52L8 1.15z"/></svg><span data-repo="whmcs-blockchain">24</span></span>
+        </div>
+        <p>Платёжный шлюз Blockchain.com (Bitcoin) для WHMCS.</p>
+      </li>
+      <li>
+        <div class="head">
+          <a class="repo" href="https://github.com/thalidzhokov/matomo-docker-compose">matomo-docker-compose</a>
+          <span class="stars" aria-label="21 на GitHub"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 1.15l1.76 3.82 4.18.52-3.08 2.88.8 4.15L8 10.48l-3.66 2.04.8-4.15L2.06 5.49l4.18-.52L8 1.15z"/></svg><span data-repo="matomo-docker-compose">21</span></span>
+        </div>
+        <p>Docker Compose для Matomo на официальном образе.</p>
+      </li>
+      <li>
+        <div class="head">
+          <a class="repo" href="https://github.com/thalidzhokov/country-codes">country-codes</a>
+          <span class="stars" aria-label="12 на GitHub"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 1.15l1.76 3.82 4.18.52-3.08 2.88.8 4.15L8 10.48l-3.66 2.04.8-4.15L2.06 5.49l4.18-.52L8 1.15z"/></svg><span data-repo="country-codes">12</span></span>
+        </div>
+        <p>PHP-класс: коды стран ISO 3166-1 и телефонные коды.</p>
+      </li>
+      <li>
+        <div class="head">
+          <a class="repo" href="https://github.com/thalidzhokov/exchange-rates-cbrf">exchange-rates-cbrf</a>
+          <span class="stars" aria-label="10 на GitHub"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 1.15l1.76 3.82 4.18.52-3.08 2.88.8 4.15L8 10.48l-3.66 2.04.8-4.15L2.06 5.49l4.18-.52L8 1.15z"/></svg><span data-repo="exchange-rates-cbrf">10</span></span>
+        </div>
+        <p>PHP-класс курсов ЦБ РФ: ISO 4217, курс к рублю и кросс-курсы.</p>
+      </li>
+      <li>
+        <div class="head">
+          <a class="repo" href="https://github.com/thalidzhokov/whmcs-yandex-metrika">whmcs-yandex-metrika</a>
+          <span class="stars" aria-label="8 на GitHub"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 1.15l1.76 3.82 4.18.52-3.08 2.88.8 4.15L8 10.48l-3.66 2.04.8-4.15L2.06 5.49l4.18-.52L8 1.15z"/></svg><span data-repo="whmcs-yandex-metrika">8</span></span>
+        </div>
+        <p>Интеграция Яндекс.Метрики в WHMCS.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="plugins-title">
+    <h2 id="plugins-title">Плагины для WordPress</h2>
+    <ul class="repos">
+      <li>
+        <a class="repo" href="https://github.com/thalidzhokov/wp-delete-guard">wp-delete-guard</a>
+        <p>Запрет и лог удаления записей по типам постов.</p>
+      </li>
+      <li>
+        <a class="repo" href="https://github.com/thalidzhokov/wp-email-guard">wp-email-guard</a>
+        <p>Блокировка регистрации, комментариев и смены почты по чёрному списку Postalon.</p>
+      </li>
+      <li>
+        <a class="repo" href="https://github.com/thalidzhokov/wp-disable-extras">wp-disable-extras</a>
+        <p>Отключение лишнего в ядре WordPress, Yoast SEO, Redis Object Cache, EmbedPress, WPForms и WP Mail SMTP.</p>
+      </li>
+    </ul>
+  </section>
+</main>
+<script>
+(function () {
+  var nodes = document.querySelectorAll("[data-repo]");
+  if (!nodes.length || !window.fetch) return;
+  fetch("https://api.github.com/users/thalidzhokov/repos?per_page=100")
+    .then(function (res) { return res.ok ? res.json() : Promise.reject(); })
+    .then(function (repos) {
+      if (!repos || !repos.forEach) return;
+      var stars = {};
+      repos.forEach(function (repo) { stars[repo.name] = repo.stargazers_count; });
+      nodes.forEach(function (node) {
+        var count = stars[node.getAttribute("data-repo")];
+        if (typeof count !== "number") return;
+        node.textContent = String(count);
+        if (node.parentNode) node.parentNode.setAttribute("aria-label", count + " на GitHub");
+      });
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
